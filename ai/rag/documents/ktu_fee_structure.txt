@@ -1,0 +1,199 @@
+KTU FEE STRUCTURE AND PAYMENT POLICY - APJ Abdul Kalam Technological University
+==================================================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2025-26
+
+1. FEE STRUCTURE (B.Tech Programs)
+-------------------------------------
+
+1.1 Government/Aided Colleges
+(a) Tuition Fee: ₹15,000 per semester
+(b) University Fee: ₹8,500 per semester
+(c) Laboratory Fee: ₹5,000 per semester
+(d) Library Fee: ₹1,000 per semester
+(e) Sports Fee: ₹1,000 per semester
+(f) Medical Insurance: ₹500 per semester
+(g) Student Welfare Fund: ₹500 per semester
+(h) Total per semester: ₹32,000
+(i) Total for 8 semesters: ₹2,56,000
+
+1.2 Self-Financing/Private Colleges
+(a) Tuition Fee: ₹50,000 - ₹1,50,000 per semester
+(b) University Fee: ₹8,500 per semester
+(c) Laboratory Fee: ₹10,000 per semester
+(d) Library Fee: ₹1,000 per semester
+(e) Sports Fee: ₹1,000 per semester
+(f) Medical Insurance: ₹500 per semester
+(g) Student Welfare Fund: ₹500 per semester
+(h) Total per semester: ₹71,500 - ₹1,71,500
+
+1.3 NRI/Management Quota
+(a) Tuition Fee: USD 5,000 - 8,000 per semester
+(b) University Fee: ₹8,500 per semester
+(c) Other fees as applicable
+
+1.4 Lateral Entry
+(a) Same fee structure as regular students
+(b) Additional credit equivalence fee: ₹2,000
+
+2. HOSTEL FEES
+----------------
+
+2.1 Admission Fee (One-time)
+(a) Hostel Admission: ₹5,000
+(b) Caution Deposit (refundable): ₹10,000
+
+2.2 Semester Fee
+(a) Room Rent: ₹15,000 - ₹25,000 per semester
+(b) Mess Advance: ₹20,000 - ₹30,000 per semester
+(c) Electricity Charges: ₹3,000 per semester
+(d) Water Charges: ₹1,000 per semester
+(e) Maintenance: ₹2,000 per semester
+(f) Total per semester: ₹41,000 - ₹61,000
+
+2.3 Hostel Categories
+(a) Non-AC Room: ₹15,000 rent per semester
+(b) AC Room: ₹25,000 rent per semester
+(c) Single Occupancy: Additional ₹5,000
+
+3. PAYMENT METHODS
+--------------------
+
+3.1 Online Payment
+(a) Portal: ktu.edu.in/fees
+(b) Accepted cards: Visa, MasterCard, Rupay
+(c) Net Banking: All major banks
+(d) UPI: Google Pay, PhonePe, Paytm
+(e) Transaction fee: 1.5% for cards, NIL for UPI/NetBanking
+
+3.2 Bank Challan
+(a) Download challan from student portal
+(b) Pay at designated banks (SBI, Canara, Federal)
+(c) Submit receipt to accounts office within 3 days
+
+3.3 Demand Draft
+(a) In favor of "KTU Affiliated College [College Name]"
+(b) Payable at [City]
+(c) Submit to accounts office with admission receipt
+
+4. PAYMENT DEADLINES
+----------------------
+
+4.1 Regular Payment
+(a) Odd Semester: July 15
+(b) Even Semester: January 15
+(c) Late payment: Additional ₹500 fine
+
+4.2 Delayed Payment
+(a) 1-15 days late: ₹500 fine
+(b) 16-30 days late: ₹1,000 fine
+(c) 30+ days late: ₹2,000 fine + blocked registration
+(d) 60+ days: Debarment from classes
+
+5. FEE CONCESSIONS AND SCHOLARSHIPS
+--------------------------------------
+
+5.1 Merit Scholarship
+(a) CGPA >= 9.0: 50% tuition fee waiver
+(b) CGPA >= 8.5: 25% tuition fee waiver
+(c) CGPA >= 8.0: 10% tuition fee waiver
+
+5.2 Need-Based Concession
+(a) BPL Certificate holders: Full tuition fee waiver
+(b) Single parent: 25% tuition fee waiver
+(c) Orphan students: Full fee waiver
+
+5.3 Government Scholarships
+(a) Post-Matric Scholarship (SC/ST): Full fees
+(b) Merit-cum-Means: ₹25,000 per year
+(c) State Rank Holders: ₹50,000 per year
+(d) National Sports Quota: Full fees
+(e) Cultural Scholarship: ₹10,000 per year
+
+5.4 Fee Payment in Installments
+(a) Students can pay in 2 installments per semester
+(b) First installment: 60% by deadline
+(c) Second installment: 40% within 30 days
+(d) Installment facility requires HOD approval
+
+6. REFUND POLICY
+------------------
+
+6.1 Withdrawal Before Semester
+(a) 30+ days before: Full refund minus ₹5,000
+(b) 15-29 days before: 75% refund
+(c) 1-14 days before: 50% refund
+(d) After semester starts: No refund
+
+6.2 Course Dropping
+(a) During add/drop period: Full credit refund
+(b) After add/drop: No refund for dropped course
+
+6.3 Hostel Fee Refund
+(a) Before occupancy: Full refund
+(b) Within 1 week: 75% refund
+(c) After 1 week: No refund (mess charges prorated)
+
+7. OUTSTANDING DUES
+---------------------
+
+7.1 Consequences of Non-Payment
+(a) Block on result publication
+(b) Block on examination registration
+(c) Block on certificate issuance
+(d) Block on transfer certificate
+(e) Recovery proceedings for amounts > ₹10,000
+
+7.2 Payment Plans
+(a) Students with genuine financial difficulties can request
+(b) Apply to Principal with income certificate
+(c) Maximum 4 installments allowed
+(d) Post-dated cheques required
+
+8. SPECIAL FEE COMPONENTS
+---------------------------
+
+8.1 Examination Fee
+(a) Regular exam: ₹1,000 per semester
+(b) Supplementary exam: ₹500 per paper
+(c) Revaluation: ₹500 per paper
+(d) Grade improvement: ₹1,000 per course
+
+8.2 Other Fees
+(a) ID Card: ₹200 (duplicate: ₹100)
+(b) Migration Certificate: ₹200
+(c) Transfer Certificate: ₹100
+(d) Bonafide Certificate: ₹50
+(e) Transcript: ₹500 per copy
+(f) Degree Certificate: ₹500
+
+9. FEE MANAGEMENT SYSTEM
+--------------------------
+
+9.1 ETLab Integration
+(a) Students can view fee status on dashboard
+(b) Online payment through ETLab portal
+(c) Receipt download after payment
+(d) Due date reminders via SMS/email
+
+9.2 Faculty Access
+(a) View class-wise fee collection status
+(b) Generate fee defaulters list
+(c) Mark fee receipt in student records
+
+10. CONTACT INFORMATION
+-------------------------
+
+10.1 Fee Queries
+(a) Accounts Office: accounts@college.edu.in
+(b) Phone: 0471-XXXXXXX
+(c) Hours: 9:30 AM - 4:30 PM (Mon-Sat)
+
+10.2 Scholarship Queries
+(a) Scholarship Cell: scholarship@college.edu.in
+(b) Phone: 0471-XXXXXXX
+(c) Office: Admin Block, Room 105
+
+Source: KTU Finance Circular 2025-26
+Last Updated: 2025-06-01

@@ -1,0 +1,124 @@
+KTU GRADING SYSTEM - APJ Abdul Kalam Technological University
+=============================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2024-25 onwards
+
+1. GRADE POINT SYSTEM
+-----------------------
+KTU follows a 10-point grading system for evaluation of student performance.
+
+Grade | Grade Point | Percentage Range | Description
+------|-------------|------------------|-------------
+O     | 10          | 90-100%          | Outstanding
+A+    | 9           | 80-89%           | Excellent
+A     | 8.5         | 75-79%           | Very Good
+B+    | 8           | 70-74%           | Good
+B     | 7.5         | 65-69%           | Above Average
+C     | 7           | 60-64%           | Average
+D     | 6.5         | 55-59%           | Below Average
+E     | 6           | 50-54%           | Pass
+F     | 0           | Below 50%        | Fail
+SA    | 0           | -                | Shortage of Attendance
+RA    | 0           | -                | Reappearance
+I     | 0           | -                | Incomplete
+
+2. SEMESTER GRADE POINT AVERAGE (SGPA)
+-----------------------------------------
+SGPA is calculated for each semester using the formula:
+
+SGPA = Σ(Ci × Gi) / Σ(Ci)
+
+Where:
+- Ci = Credits for course i
+- Gi = Grade point obtained in course i
+- Sum is over all courses in the semester
+
+Example:
+Course   Credits (Ci)  Grade  Grade Point (Gi)  Ci × Gi
+CS301    4             A+     9                 36
+CS302    4             A      8.5               34
+CS303    3             B+     8                 24
+CS304    3             B      7.5               22.5
+MA301    3             C      7                 21
+CS301L   1             A+     9                 9
+CS302L   1             A      8.5               8.5
+CS303L   1             B+     8                 8
+-------  ---------     -----  ----------        --------
+Total    20                             163
+
+SGPA = 163 / 20 = 8.15
+
+3. CUMULATIVE GRADE POINT AVERAGE (CGPA)
+-------------------------------------------
+CGPA is calculated across all semesters:
+
+CGPA = Σ(Ci × Gi) / Σ(Ci) [over all semesters]
+
+Example:
+Semester  Credits  SGPA   Credits × SGPA
+S1        22       7.8    171.6
+S2        22       8.0    176.0
+S3        20       8.15   163.0
+S4        20       8.2    164.0
+S5        20       8.0    160.0
+--------  ------   -----  -------------
+Total     104             834.6
+
+CGPA = 834.6 / 104 = 8.03
+
+4. INTERNAL ASSESSMENT (IA)
+-----------------------------
+Internal Assessment carries 40% weightage in each course.
+
+Components:
+(a) Two Series Tests (best of 2): 30 marks
+(b) Assignments: 10 marks
+(c) Attendance: 5 marks
+(d) Viva/Participation: 5 marks
+Total IA: 50 marks (scaled to 40)
+
+Minimum IA requirement:
+- A student must score minimum 15 out of 40 in IA to be eligible 
+  for the end-semester examination.
+
+5. END SEMESTER EXAMINATION (ESE)
+-----------------------------------
+- ESE carries 60% weightage (60 marks out of 100)
+- Duration: 3 hours
+- Passing: Minimum 30% in ESE (18 out of 60) AND minimum overall 40%
+
+6. PASSING CRITERIA
+---------------------
+A student passes a course if:
+(a) SGPA for the course >= 5.0 (minimum grade E)
+(b) Minimum attendance requirement met (75%)
+(c) Minimum IA requirement met (15/40)
+
+7. REVALUATION
+----------------
+(a) Students can apply for revaluation within 15 days of result publication
+(b) Fee: ₹500 per paper
+(c) Maximum 2 revaluations per course
+(d) The revalued mark is FINAL
+(e) If the revalued mark is lower, the original mark is retained
+
+8. BACKLOG/ARREAR
+--------------------
+(a) Students must clear all backlogs before graduation
+(b) Maximum 4 semesters allowed for backlog clearance
+(c) Backlog exams are conducted twice a year (May and December)
+(d) Grade point for backlog = maximum of all attempts
+
+9. PROMOTION RULES
+--------------------
+(a) A student is promoted to the next semester if:
+    - Pass in at least 50% of courses in the current semester
+    - OR CGPA >= 4.0
+
+(b) Detention occurs if:
+    - Fail in more than 50% of courses
+    - AND CGPA < 4.0
+
+Source: KTU Ordinance 2 (Academic), Section 2.5
+Last Updated: 2024-08-15

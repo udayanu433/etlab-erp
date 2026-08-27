@@ -1,0 +1,576 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Source Sans Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.42857143;
+    color: var(--etlab-textPrimary, #333333);
+    background-color: var(--etlab-bodyBg, #ecf0f5);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* ─── AdminLTE / ETLab Theme Styles ─── */
+
+/* Scrollbar styling to match AdminLTE */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}
+
+/* Mobile responsive overrides */
+@media (max-width: 768px) {
+  .mantine-AppShell-main {
+    padding: 0 !important;
+  }
+}
+
+/* Dashboard shortcut hover animation */
+.dashboard-shortcut {
+  transition: all 0.2s ease;
+}
+.dashboard-shortcut:hover {
+  background-color: #e8f4fc;
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Modal backdrop animation */
+.modal-backdrop {
+  transition: opacity 0.3s ease;
+}
+
+/* ─── Print-Friendly Styles (etlab-style) ─── */
+@media print {
+  /* Hide non-essential elements */
+  .mantine-AppShell-header,
+  .mantine-AppShell-navbar,
+  .mantine-AppShell-aside,
+  .mantine-AppShell-footer,
+  .chatbot-container,
+  button,
+  .mantine-ActionIcon-root,
+  .mantine-Menu-target,
+  [data-testid="sidebar-collapse"],
+  .sidebar-logout {
+    display: none !important;
+  }
+
+  /* Reset layout for print */
+  .mantine-AppShell-main {
+    margin: 0 !important;
+    padding: 10px !important;
+    width: 100% !important;
+  }
+
+  body {
+    background: white !important;
+    font-size: 11px !important;
+    color: #000 !important;
+  }
+
+  /* Page settings */
+  @page {
+    margin: 1cm;
+    size: A4 portrait;
+  }
+
+  /* Table print styles */
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    font-size: 11px !important;
+  }
+
+  th, td {
+    border: 1px solid #000 !important;
+    padding: 4px 8px !important;
+    color: #000 !important;
+    background: white !important;
+  }
+
+  th {
+    background: #eee !important;
+    font-weight: bold !important;
+  }
+
+  /* Badge print override */
+  .mantine-Badge-root {
+    border: 1px solid #000 !important;
+    background: white !important;
+    color: #000 !important;
+  }
+
+  /* Paper/Card print override */
+  .mantine-Paper-root {
+    border: none !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+
+  /* Progress bar print override */
+  .mantine-Progress-root {
+    border: 1px solid #000 !important;
+    background: white !important;
+  }
+
+  .mantine-Progress-bar {
+    background: #000 !important;
+  }
+
+  /* Remove colored headers */
+  .mantine-Box-root[style*="background-color"] {
+    background: #f0f0f0 !important;
+  }
+
+  /* Print header */
+  .print-header {
+    display: block !important;
+    text-align: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #000;
+  }
+
+  .print-header h1 {
+    font-size: 18px;
+    margin: 0;
+  }
+
+  .print-header p {
+    font-size: 12px;
+    color: #666;
+    margin: 4px 0 0;
+  }
+
+  /* Print footer */
+  .print-footer {
+    display: block !important;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ccc;
+    font-size: 10px;
+    color: #666;
+  }
+
+  /* Prevent page breaks inside tables */
+  tr {
+    page-break-inside: avoid;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  /* Attendance-specific */
+  .attendance-progress {
+    border: 1px solid #000 !important;
+  }
+}
+
+/* Print header/footer hidden by default */
+.print-header,
+.print-footer {
+  display: none;
+}
+
+/* ─── Focus styles for keyboard navigation ─── */
+.sidebar-nav-item:focus-visible {
+  outline: 2px solid #3c8dbc;
+  outline-offset: -2px;
+  background-color: #1e282c !important;
+}
+
+.sidebar-nav-item:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* AdminLTE widget boxes */
+.widget-box {
+  background: #fff;
+  border: 1px solid #d2d6de;
+  border-radius: 3px;
+  margin-bottom: 10px;
+}
+.widget-box .widget-title {
+  background: #f5f5f5;
+  border-bottom: 1px solid #eee;
+  padding: 10px 15px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.widget-box .widget-content {
+  padding: 15px;
+}
+
+/* The portal uses the compact, high-information legacy ETLab visual language:
+   a blue utility bar, charcoal navigation and flat bordered content panels. */
+.mantine-AppShell-header {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
+}
+.etlab-topbar {
+  color: #e9e9e9;
+  border-bottom: 1px solid #111 !important;
+}
+.etlab-logo-mark {
+  color: #37b4dc;
+  font-size: 44px;
+  font-weight: 300;
+  line-height: 30px;
+  transform: rotate(-28deg);
+}
+.etlab-sidebar {
+  background: #444 !important;
+}
+.etlab-main {
+  background: #ededed !important;
+}
+.etlab-breadcrumb {
+  height: 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 24px;
+  background: #e8e8e8;
+  border-bottom: 1px solid #d0d0d0;
+}
+.etlab-sidebar .sidebar-nav-item > .mantine-Group-root {
+  min-height: 58px;
+  border-left-width: 0 !important;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.etlab-sidebar .sidebar-nav-item .mantine-Text-root {
+  font-size: 13px;
+}
+.mantine-AppShell-main {
+  min-width: 0;
+}
+.mantine-Paper-root[withborder],
+.mantine-Paper-root {
+  border-radius: 2px;
+}
+.mantine-Table-root thead tr {
+  background: #f4f4f4;
+}
+.mantine-Table-root th {
+  color: #444;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Shared page contract: every portal screen uses the same compact ETLab
+   canvas, regardless of which role or feature rendered it. */
+.mantine-AppShell-main > .mantine-Stack-root {
+  padding: 15px !important;
+  gap: 15px !important;
+}
+.mantine-AppShell-main .mantine-Title-root {
+  color: #333;
+  font-weight: 600;
+}
+.mantine-AppShell-main .mantine-Paper-root {
+  border: 1px solid #d2d6de;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, .08);
+}
+.mantine-AppShell-main .mantine-Paper-root > .mantine-Group-root:first-child,
+.mantine-AppShell-main .etlab-panel-header {
+  min-height: 38px;
+}
+.mantine-AppShell-main .mantine-Table-table {
+  border-collapse: collapse;
+}
+.mantine-AppShell-main .mantine-Table-th,
+.mantine-AppShell-main .mantine-Table-td {
+  border-color: #e1e1e1;
+  padding: 7px 9px;
+}
+.mantine-AppShell-main .mantine-Table-tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+.mantine-AppShell-main .mantine-TextInput-input,
+.mantine-AppShell-main .mantine-PasswordInput-input,
+.mantine-AppShell-main .mantine-Textarea-input,
+.mantine-AppShell-main .mantine-Select-input {
+  border-radius: 0;
+  min-height: 34px;
+  font-size: 13px;
+}
+.mantine-AppShell-main .mantine-Button-root {
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.mantine-AppShell-main .mantine-Tabs-tab {
+  border-radius: 0;
+  font-size: 13px;
+}
+
+/* AdminLTE alerts */
+.alert-success-custom {
+  background-color: #dff0d8;
+  border-color: #d6e9c6;
+  color: #3c763d;
+  padding: 12px 20px;
+  border-radius: 3px;
+  margin-bottom: 15px;
+}
+.alert-info-custom {
+  background-color: #d9edf7;
+  border-color: #bce8f1;
+  color: #31708f;
+  padding: 12px 20px;
+  border-radius: 3px;
+  margin-bottom: 15px;
+}
+
+/* AdminLTE shortcut icons */
+.shortcut-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 40px;
+  color: #fff;
+  margin-bottom: 5px;
+}
+.shortcut-label {
+  display: block;
+  font-size: 11px;
+  color: #444;
+  margin-top: 2px;
+  text-align: center;
+}
+
+/* AdminLTE news ticker */
+.ticker {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+}
+.ticker li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #f4f4f4;
+  transition: all 0.3s;
+}
+.ticker li:hover {
+  background-color: #f9f9f9;
+}
+.news-date {
+  font-size: 11px;
+  color: #999;
+  margin-bottom: 4px;
+}
+.news-heading {
+  font-weight: 700;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 4px;
+}
+.news-content {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* AdminLTE breadcrumb */
+.breadcrumb-custom {
+  background: #f5f5f5;
+  padding: 8px 15px;
+  margin-bottom: 15px;
+  border-radius: 3px;
+  font-size: 12px;
+}
+.breadcrumb-custom a {
+  color: #3c8dbc;
+  text-decoration: none;
+}
+.breadcrumb-custom a:hover {
+  text-decoration: underline;
+}
+
+/* ETLab Legacy Styles (Bootstrap 3/4 Exact Visual Mimics) */
+
+/* ETLab Legacy Styles (Bootstrap 3/4 Exact Visual Mimics) */
+
+/* Rigid, flat container panel */
+.etlab-panel {
+  margin-bottom: 20px;
+  background-color: #ffffff;
+  border: 1px solid #d2d6de; /* Classic AdminLTE light gray */
+  border-top: 3px solid #337ab7; /* Standard primary top stripe */
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+  border-radius: 3px;
+}
+
+.etlab-panel-header {
+  color: #444;
+  display: block;
+  padding: 10px 15px;
+  position: relative;
+  border-bottom: 1px solid #f4f4f4;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.etlab-panel-body {
+  padding: 15px;
+  background-color: #ffffff;
+}
+
+/* Flat form inputs */
+.etlab-form-group {
+  margin-bottom: 15px;
+}
+
+.etlab-label {
+  display: inline-block;
+  max-width: 100%;
+  margin-bottom: 5px;
+  font-weight: 700;
+  font-size: 12px;
+  color: #333;
+}
+
+.etlab-input {
+  display: block;
+  width: 100%;
+  height: 34px;
+  padding: 6px 12px;
+  font-size: 13px;
+  line-height: 1.42857143;
+  color: #555;
+  background-color: #fff;
+  background-image: none;
+  border: 1px solid #ccc;
+  border-radius: 0px; /* legacy square style */
+  box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+  transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+}
+
+.etlab-input:focus {
+  border-color: #337ab7;
+  outline: 0;
+  box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(51,122,183,.6);
+}
+
+/* Classic buttons */
+.etlab-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  margin-bottom: 0;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.42857143;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  background-image: none;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  user-select: none;
+}
+
+.etlab-btn-primary {
+  color: #fff;
+  background-color: #337ab7;
+  border-color: #2e6da4;
+}
+
+.etlab-btn-primary:hover {
+  background-color: #286090;
+  border-color: #204d74;
+}
+
+.etlab-btn-primary:focus {
+  background-color: #286090;
+  border-color: #122b40;
+}
+
+.etlab-btn-block {
+  display: block;
+  width: 100%;
+}
+
+/* Dense structural tables */
+.etlab-table {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.etlab-table th {
+  background-color: #f5f5f5;
+  color: #333;
+  font-weight: bold;
+  font-size: 11px;
+  text-transform: uppercase;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.etlab-table td {
+  padding: 5px 8px;
+  border: 1px solid #ddd;
+  font-size: 12px;
+  color: #444;
+  vertical-align: middle;
+}
+
+.etlab-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.etlab-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Timetable-specific overrides */
+.timetable-cell {
+  height: 60px;
+  width: 120px;
+  text-align: center;
+  font-size: 11px;
+  vertical-align: top;
+}
+
+.timetable-cell-code {
+  font-weight: bold;
+  color: #337ab7;
+}
+
+.timetable-cell-sub {
+  color: #666;
+  font-size: 10px;
+}
+
+.timetable-cell-faculty {
+  color: #888;
+  font-size: 9px;
+  font-style: italic;
+}

@@ -1,0 +1,75 @@
+KTU ATTENDANCE POLICY - APJ Abdul Kalam Technological University
+================================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2024-25 onwards
+
+1. MINIMUM ATTENDANCE REQUIREMENT
+---------------------------------
+(a) A student must maintain a minimum of 75% attendance in each course 
+    (theory, tutorial, practical, and sessional) to be eligible to appear 
+    for the end-semester examination.
+
+(b) A student with attendance between 60% and 75% may be allowed to 
+    appear for the examination with the written recommendation of the 
+    Head of Department and approval of the Principal, subject to the 
+    condition that the student submits a written undertaking.
+
+(c) Students with attendance below 60% SHALL BE DETAINED from appearing 
+    for the end-semester examination. No relaxation is permitted under 
+    any circumstances.
+
+2. COMPUTATION OF ATTENDANCE
+-----------------------------
+(a) Attendance is computed on a percentage basis:
+    Attendance % = (Number of classes attended / Total classes held) × 100
+
+(b) Both theory and practical sessions are counted separately.
+
+(c) Late arrival (more than 15 minutes after the class starts) shall 
+    be treated as absence for that session.
+
+(d) Leave on medical grounds must be supported by a medical certificate 
+    produced within 3 working days of rejoining.
+
+3. TYPES OF LEAVE
+------------------
+(a) Casual Leave: Maximum 6 days per semester (with prior permission)
+(b) Medical Leave: With valid medical certificate (max 10 days per semester)
+(c) On Duty (OD) Leave: For representing college in sports, cultural, 
+    or academic events (with prior approval from HOD)
+(d)丧假 (Bereavement Leave): 3 days for immediate family members
+
+4. CONSEQUENCES OF SHORTAGE
+-----------------------------
+(a) Students below 75% attendance will receive a WARNING notice from 
+    the class advisor.
+
+(b) Students below 70% attendance will be reported to the HOD and 
+    parents/guardians will be notified.
+
+(c) Students below 65% attendance will be called for a disciplinary 
+    hearing.
+
+(d) Students below 60% attendance will be DETAINED from examinations 
+    and may face additional disciplinary action.
+
+5. ATTENDANCE COMMITTEE
+-------------------------
+Each department shall constitute an Attendance Committee consisting of:
+- Head of Department (Chairperson)
+- Two senior faculty members
+- One class advisor
+
+The committee shall review attendance records weekly and take appropriate 
+action for students with attendance shortage.
+
+6. APPEAL PROCESS
+------------------
+(a) A student may appeal against detention within 7 days of notification.
+(b) The appeal must be submitted to the HOD with supporting documents.
+(c) The Attendance Committee shall dispose of the appeal within 15 days.
+(d) The decision of the committee is final and binding.
+
+Source: KTU Ordinance 3 (Examination), Section 3.4
+Last Updated: 2024-08-15

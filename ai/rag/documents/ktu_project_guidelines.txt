@@ -1,0 +1,246 @@
+KTU PROJECT AND THESIS GUIDELINES - APJ Abdul Kalam Technological University
+==============================================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2025-26
+
+1. B.TECH PROJECT (CAPSTONE)
+-------------------------------
+
+1.1 Overview
+(a) Mandatory for all B.Tech students
+(b) 6 credits (typically in S7 and S8)
+(c) Team size: 1-4 students
+(d) Duration: 2 semesters (S7-S8)
+
+1.2 Project Phases
+(a) Phase 1 (S7): Literature survey, problem identification,
+    proposal submission, initial implementation
+(b) Phase 2 (S8): Full implementation, testing, thesis writing,
+    viva voce, publication
+
+1.3 Timeline (S7-S8)
+(a) Topic Registration: S7, Week 1-2
+(b) Guide Allocation: S7, Week 3
+(c) Proposal Submission: S7, Week 8
+(d) Progress Review (Monthly): S7, Every month
+(e) Internal Viva: S7, Week 14
+(f) Mid-S7 Review: S7, Week 12
+(g) S7 Submission: S7, Week 16
+(h) S8 Implementation: S8, Week 1-12
+(i) Thesis Submission: S8, Week 13
+(j) External Viva: S8, Week 15
+(k) Final Report: S8, Week 16
+
+1.4 Guide Selection
+(a) HOD assigns guide based on student preference
+(b) Guide must be faculty member with minimum 3 years experience
+(c) External guide allowed with HOD approval
+(d) Maximum 6 students per guide
+
+2. PROJECT PROPOSAL
+---------------------
+
+2.1 Proposal Contents
+(a) Title of the project
+(b) Problem statement
+(c) Literature survey (minimum 10 references)
+(d) Objectives
+(e) Methodology
+(f) Expected outcomes
+(g) Timeline
+(h) Team composition
+(i) Guide details
+
+2.2 Proposal Format
+(a) Maximum 20 pages
+(b) Font: Times New Roman, 12pt
+(c) Line spacing: 1.5
+(d) Margins: 1 inch all sides
+(e) References: IEEE format
+
+2.3 Proposal Submission
+(a) Online submission through student portal
+(b) Hard copy to guide for approval
+(c) HOD approval required
+(d) Deadline: S7, Week 8
+
+3. PROGRESS REVIEW
+--------------------
+
+3.1 Monthly Review
+(a) Conducted by guide
+(b) Progress report submission
+(c) Demo of implemented features
+(d) Next month planning
+
+3.2 Review Report
+(a) Work completed
+(b) Challenges faced
+(c) Next month plan
+(d) Guide feedback
+
+3.3 Mid-S7 Review
+(a) Formal review by committee
+(b) Presentation (15 minutes)
+(c) Q&A session
+(d) Feedback and recommendations
+
+4. THESIS WRITING
+-------------------
+
+4.1 Thesis Structure
+(a) Title Page
+(b) Certificate (guide, HOD, Principal)
+(c) Acknowledgment
+(d) Abstract (250-500 words)
+(e) Table of Contents
+(f) List of Figures/Tables
+(g) List of Abbreviations
+(h) Chapter 1: Introduction
+(i) Chapter 2: Literature Survey
+(j) Chapter 3: Methodology
+(k) Chapter 4: Implementation
+(l) Chapter 5: Results and Discussion
+(m) Chapter 6: Conclusion and Future Work
+(n) References
+(o) Appendices
+
+4.2 Chapter Details
+(a) Introduction: 10-15 pages
+(b) Literature Survey: 15-20 pages
+(c) Methodology: 10-15 pages
+(d) Implementation: 15-20 pages
+(e) Results: 10-15 pages
+(f) Conclusion: 5-10 pages
+(g) Total: 80-120 pages
+
+4.3 Formatting Requirements
+(a) Font: Times New Roman, 12pt
+(b) Line spacing: 1.5
+(c) Margins: 1 inch all sides
+(d) Page numbers: Bottom center
+(e) Headers/Footers: Chapter title
+(f) Figures/Tables: Numbered and captioned
+
+4.4 References
+(a) IEEE citation format
+(b) Minimum 20 references
+(c) At least 5 from last 5 years
+(d) Mix of journals and conferences
+(e) Online sources with access dates
+
+5. PLAGIARISM CHECK
+---------------------
+
+5.1 Plagiarism Policy
+(a) Maximum 20% similarity allowed
+(b) Checked using Turnitin
+(c) Submission only after passing plagiarism check
+(d) Multiple submissions allowed until pass
+
+5.2 Consequences of Plagiarism
+(a) First offense: Rejection + resubmission
+(b) Second offense: Grade reduction
+(c) Third offense: Project failure
+(d) Severe cases: Rustication
+
+5.3 How to Avoid Plagiarism
+(a) Proper citation of all sources
+(b) Paraphrasing with references
+(c) Original work only
+(d) Self-citation disclosure
+
+6. VIVA VOCE
+--------------
+
+6.1 Internal Viva (S7)
+(a) Conducted by guide and one faculty member
+(b) Duration: 20 minutes
+(c) Presentation: 10 minutes
+(d) Q&A: 10 minutes
+
+6.2 External Viva (S8)
+(a) Conducted by external examiner and internal guide
+(b) Duration: 30 minutes
+(c) Presentation: 15 minutes
+(d) Q&A: 15 minutes
+(e) Demo of project: 10 minutes
+
+6.3 Viva Evaluation
+(a) Technical knowledge: 30%
+(b) Presentation skills: 20%
+(c) Project implementation: 30%
+(d) Viva answers: 20%
+
+7. GRADING
+------------
+
+7.1 Project Evaluation
+(a) S7 Evaluation: 40 marks
+(b) S8 Evaluation: 60 marks
+(c) Total: 100 marks
+
+7.2 Grade Distribution
+(a) 90-100: O (Outstanding)
+(b) 80-89: A+ (Excellent)
+(c) 70-79: A (Very Good)
+(d) 60-69: B+ (Good)
+(e) 50-59: B (Above Average)
+(f) 40-49: C (Average)
+(g) Below 40: F (Fail)
+
+8. PUBLICATION
+---------------
+
+8.1 Publication Incentive
+(a) Journal paper: ₹5,000 reward
+(b) Conference paper: ₹2,000 reward
+(c) Patent filing: ₹10,000 support
+
+8.2 Publication Requirements
+(a) Original work only
+(b) Guide as co-author
+(c) College affiliation mandatory
+(d) Publication fee from college fund
+
+9. DOCUMENTS REQUIRED
+-----------------------
+
+9.1 For Topic Registration
+(a) Topic preference form (3 choices)
+(b) Team member details
+(c) Guide preference
+
+9.2 For Proposal
+(a) Proposal document
+(b) Literature survey report
+(c) Guide approval letter
+
+9.3 For Thesis Submission
+(a) Final thesis (hard + soft copy)
+(b) Plagiarism report
+(c) Guide certificate
+(d) HOD certificate
+(e) Principal certificate
+
+10. CONTACT INFORMATION
+-------------------------
+
+10.1 Project Coordinator
+(a) Name: [Coordinator Name]
+(b) Phone: 0471-XXXXXXX
+(c) Email: project@college.edu.in
+
+10.2 HOD (CSE)
+(a) Name: [HOD Name]
+(b) Phone: 0471-XXXXXXX
+(c) Email: hod.cs@college.edu.in
+
+10.3 KTU Academic Section
+(a) Email: academic@ktu.edu.in
+(b) Phone: 0471-2598122
+(c) Hours: 9:30 AM - 4:30 PM
+
+Source: KTU Project Guidelines 2025
+Last Updated: 2025-06-01

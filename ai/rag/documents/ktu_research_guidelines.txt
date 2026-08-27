@@ -1,0 +1,224 @@
+KTU RESEARCH AND PUBLICATION GUIDELINES - APJ Abdul Kalam Technological University
+=====================================================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2025-26
+
+1. RESEARCH OVERVIEW
+----------------------
+
+1.1 Research Areas
+(a) Computer Science and Engineering
+(b) Electronics and Communication
+(c) Electrical and Electronics
+(d) Mechanical Engineering
+(e) Civil Engineering
+(f) Chemical Engineering
+(g) Biotechnology
+(h) Information Technology
+
+1.2 Research Centers
+(a) Departmental research centers
+(b) Interdisciplinary research centers
+(c) Industry-sponsored research centers
+(d) KTU-funded research centers
+
+1.3 Research Funding
+(a) KTU research grants: ₹50,000 - ₹5,00,000
+(b) Government grants: ₹1,00,000 - ₹10,00,000
+(c) Industry sponsorship: Varies
+(d) International collaboration: Varies
+
+2. FACULTY RESEARCH
+---------------------
+
+2.1 Research Responsibilities
+(a) Minimum 2 publications per year
+(b) Minimum 1 funded project per 3 years
+(c) Guide minimum 2 students per year
+(d) Attend minimum 2 conferences per year
+
+2.2 Research Incentive
+(a) Journal paper: ₹10,000 - ₹50,000
+(b) Conference paper: ₹5,000 - ₹20,000
+(c) Patent filing: ₹50,000
+(d) Funded project: 10% of grant as incentive
+
+2.3 Research Leave
+(a) Maximum 1 semester per 3 years
+(b) For research collaboration
+(c) Application to Principal
+(d) KTU approval required
+
+2.4 Research Equipment
+(a) Departmental research fund
+(b) Equipment purchase: ₹1,00,000 - ₹10,00,000
+(c) Maintenance fund: 10% of equipment cost
+(d) Upgradation fund: Annual allocation
+
+3. STUDENT RESEARCH
+---------------------
+
+3.1 B.Tech Project
+(a) Mandatory for all B.Tech students
+(b) 6 credits (S7-S8)
+(c) Team size: 1-4 students
+(d) Duration: 2 semesters
+
+3.2 M.Tech Thesis
+(a) Mandatory for all M.Tech students
+(b) 20 credits
+(c) Individual work
+(d) Duration: 2 semesters
+
+3.3 Ph.D. Research
+(a) Full-time research
+(b) Minimum 3 years
+(c) Course work + thesis
+(d) Publication requirement
+
+3.4 Student Incentive
+(a) Journal paper: ₹5,000
+(b) Conference paper: ₹2,000
+(c) Patent filing: ₹10,000
+(d) Best project award: ₹25,000
+
+4. PUBLICATION GUIDELINES
+---------------------------
+
+4.1 Journal Publications
+(a) Peer-reviewed journals only
+(b) UGC/Scopus/Web of Science indexed
+(c) Minimum 2 papers per faculty per year
+(d) Student co-authorship encouraged
+
+4.2 Conference Publications
+(a) Indexed conferences only
+(b) IEEE/ACM/Springer conferences
+(c) Minimum 1 paper per faculty per year
+(d) Student participation encouraged
+
+4.3 Publication Ethics
+(a) Original work only
+(b) No plagiarism (similarity < 20%)
+(c) Proper citation
+(d) Authorship guidelines followed
+
+4.4 Publication Incentive
+(a) Scopus indexed: ₹20,000
+(b) Web of Science indexed: ₹30,000
+(c) UGC listed: ₹10,000
+(d) Conference: ₹5,000
+
+5. PATENT FILING
+------------------
+
+5.1 Patent Process
+(a) Disclosure to TLO
+(b) Prior art search
+(c) Patent drafting
+(d) Filing with Indian Patent Office
+(e) Examination and grant
+
+5.2 Patent Costs
+(a) Filing fee: ₹5,000 - ₹15,000
+(b) Drafting fee: ₹20,000 - ₹50,000
+(c) Examination fee: ₹10,000
+(d) Maintenance fee: ₹5,000 per year
+
+5.3 Patent Incentive
+(a) Filing: ₹50,000
+(b) Grant: ₹1,00,000
+(c) Commercialization: 20% of revenue
+(d) Industry collaboration: Varies
+
+6. RESEARCH COLLABORATION
+---------------------------
+
+6.1 Industry Collaboration
+(a) MoU with industries
+(b) Joint research projects
+(c) Industry-sponsored labs
+(d) Internship opportunities
+
+6.2 International Collaboration
+(a) Joint research projects
+(b) Student/faculty exchange
+(c) International conferences
+(d) Joint publications
+
+6.3 Inter-Institutional Collaboration
+(a) Joint research projects
+(b) Resource sharing
+(c) Student exchange
+(d) Faculty exchange
+
+7. RESEARCH ETHICS
+--------------------
+
+7.1 Research Integrity
+(a) Original work only
+(b) No fabrication or falsification
+(c) Proper data management
+(d) Conflict of interest disclosure
+
+7.2 Human Subjects Research
+(a) Institutional Review Board (IRB) approval
+(b) Informed consent
+(c) Confidentiality maintained
+(d) Ethical guidelines followed
+
+7.3 Animal Research
+(a) Institutional Animal Ethics Committee (IAEC) approval
+(b) Humane treatment
+(c) Minimal suffering
+(d) Ethical guidelines followed
+
+7.4 Plagiarism Policy
+(a) Maximum 20% similarity
+(b) Checked using Turnitin
+(c) First offense: Warning
+(d) Second offense: Penalty
+(e) Third offense: Disciplinary action
+
+8. RESEARCH DOCUMENTS
+-----------------------
+
+8.1 For Faculty
+(a) Research proposal
+(b) Progress reports
+(c) Final report
+(d) Publication list
+
+8.2 For Students
+(a) B.Tech project proposal
+(b) M.Tech thesis
+(c) Ph.D. thesis
+(d) Publication copies
+
+8.3 For Collaborative Research
+(a) MoU document
+(b) Joint proposal
+(c) Progress reports
+(d) Final report
+
+9. CONTACT INFORMATION
+------------------------
+
+9.1 Research Cell
+(a) Research Coordinator: [Name]
+(b) Phone: 0471-XXXXXXX
+(c) Email: research@college.edu.in
+
+9.2 KTU Research Section
+(a) Email: research@ktu.edu.in
+(b) Phone: 0471-2598122
+(c) Hours: 9:30 AM - 4:30 PM
+
+9.3 Technology Licensing Office
+(a) Phone: 0471-XXXXXXX
+(b) Email: tlo@college.edu.in
+(c) Hours: 9:30 AM - 4:30 PM
+
+Source: KTU Research Guidelines 2025
+Last Updated: 2025-06-01

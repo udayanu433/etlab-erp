@@ -1,0 +1,269 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          Int      @id @default(autoincrement())
+  email       String   @unique
+  password    String
+  name        String
+  role        String
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  student     Student?
+  faculty     Faculty?
+  parent      Parent?
+  materials   StudyMaterial[]
+}
+
+model Department {
+  id        Int       @id @default(autoincrement())
+  code      String    @unique // e.g., "CSE", "ECE", "ME"
+  name      String    // e.g., "Computer Science and Engineering"
+  batches   Batch[]
+  students  Student[]
+  faculties Faculty[]
+  courses   Course[]
+  feeStructures FeeStructure[]
+}
+
+model Batch {
+  id           Int         @id @default(autoincrement())
+  name         String      // e.g., "2021-2025", "2022-2026"
+  departmentId Int
+  department   Department  @relation(fields: [departmentId], references: [id])
+  students     Student[]
+  timetables   Timetable[]
+}
+
+model Student {
+  id              Int                  @id @default(autoincrement())
+  userId          Int                  @unique
+  user            User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rollNumber      String               @unique
+  admissionNumber String               @unique
+  departmentId    Int
+  department      Department           @relation(fields: [departmentId], references: [id])
+  batchId         Int
+  batch           Batch                @relation(fields: [batchId], references: [id])
+  semester        Int                  @default(1)
+  phone           String?
+  address         String?
+  dateOfBirth     DateTime?
+  bloodGroup      String?
+  admissionDate   DateTime?
+  attendance      Attendance[]
+  marks           InternalMark[]
+  parents         Parent[]
+  grievances      Grievance[]
+  certificates    CertificateRequest[]
+  registrations   CourseRegistration[]
+  feePayments     FeePayment[]
+  examResults     ExamResult[]
+  leaveRequests   LeaveRequest[]
+}
+
+model Faculty {
+  id           Int         @id @default(autoincrement())
+  userId       Int         @unique
+  user         User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  departmentId Int
+  department   Department  @relation(fields: [departmentId], references: [id])
+  designation  String?     // e.g., "Assistant Professor"
+  timetables   Timetable[]
+}
+
+model Parent {
+  id        Int     @id @default(autoincrement())
+  userId    Int     @unique
+  user      User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  studentId Int
+  student   Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+}
+
+model Course {
+  id           Int            @id @default(autoincrement())
+  code         String         @unique
+  name         String
+  departmentId Int?
+  department   Department?    @relation(fields: [departmentId], references: [id])
+  attendance   Attendance[]
+  marks        InternalMark[]
+  timetables   Timetable[]
+  materials    StudyMaterial[]
+  registrations CourseRegistration[]
+  exams         Exam[]
+}
+
+model Attendance {
+  id        Int      @id @default(autoincrement())
+  studentId Int
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId  Int
+  course    Course   @relation(fields: [courseId], references: [id])
+  date      DateTime
+  status    String   // "PRESENT" or "ABSENT"
+  slot      String?  // e.g., "Hour 1", "Hour 2"
+}
+
+model InternalMark {
+  id            Int     @id @default(autoincrement())
+  studentId     Int
+  student       Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId      Int
+  course        Course  @relation(fields: [courseId], references: [id])
+  examName      String  // e.g., "Series 1", "Series 2", "Assignment 1"
+  marksObtained Float
+  maxMarks      Float
+}
+
+model Timetable {
+  id         Int      @id @default(autoincrement())
+  batchId    Int
+  batch      Batch    @relation(fields: [batchId], references: [id])
+  dayOfWeek  Int
+  slot       Int
+  courseId   Int
+  course     Course   @relation(fields: [courseId], references: [id])
+  facultyId  Int?
+  faculty    Faculty? @relation(fields: [facultyId], references: [id])
+}
+
+model Grievance {
+  id          Int      @id @default(autoincrement())
+  studentId   Int
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  subject     String
+  description String
+  category    String   // "Academic", "Infrastructure", "Hostel", "Transport", "Other"
+  status      String   @default("PENDING") // "PENDING", "IN_PROGRESS", "RESOLVED", "CLOSED"
+  priority    String   @default("MEDIUM") // "LOW", "MEDIUM", "HIGH", "URGENT"
+  response    String?  // Admin/faculty response
+  respondedBy Int?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model CertificateRequest {
+  id            Int      @id @default(autoincrement())
+  studentId     Int
+  student       Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  certificateType String // "Bonafide", "CourseCompletion", "Transfer", "Migration", "Character"
+  purpose       String
+  copies        Int      @default(1)
+  status        String   @default("PENDING") // "PENDING", "APPROVED", "REJECTED", "READY"
+  remarks       String?
+  processedBy   Int?
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model StudyMaterial {
+  id          Int      @id @default(autoincrement())
+  courseId    Int
+  course      Course   @relation(fields: [courseId], references: [id])
+  title       String
+  description String?
+  fileUrl     String
+  fileType    String   // "pdf", "doc", "ppt", "link"
+  uploadedBy  Int
+  uploadedByUser User @relation(fields: [uploadedBy], references: [id])
+  createdAt   DateTime @default(now())
+}
+
+model CourseRegistration {
+  id          Int      @id @default(autoincrement())
+  studentId   Int
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId    Int
+  course      Course   @relation(fields: [courseId], references: [id])
+  semester    Int
+  status      String   @default("REGISTERED") // "REGISTERED", "DROPPED", "COMPLETED"
+  registeredAt DateTime @default(now())
+}
+
+model FeeStructure {
+  id           Int         @id @default(autoincrement())
+  name         String      // e.g. "Tuition Fee S5", "Hostel Fee"
+  amount       Float
+  semester     Int?
+  departmentId Int?
+  department   Department? @relation(fields: [departmentId], references: [id])
+  dueDate      DateTime?
+  description  String?
+  payments     FeePayment[]
+  createdAt    DateTime    @default(now())
+}
+
+model FeePayment {
+  id           Int          @id @default(autoincrement())
+  studentId    Int
+  student      Student      @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  structureId  Int
+  structure    FeeStructure @relation(fields: [structureId], references: [id])
+  amountPaid   Float
+  paymentDate  DateTime     @default(now())
+  paymentMode  String?      // "Online", "Cash", "Bank Transfer"
+  transactionId String?
+  paidAt       DateTime     @default(now())
+}
+
+model Exam {
+  id           Int      @id @default(autoincrement())
+  name         String   // e.g. "End Semester S5"
+  courseId      Int
+  course       Course   @relation(fields: [courseId], references: [id])
+  semester     Int      @default(1)
+  examDate     DateTime?
+  startTime    String?
+  endTime      String?
+  venue        String?
+  maxMarks     Float    @default(100)
+  passingMarks Float    @default(40)
+  results      ExamResult[]
+  createdAt    DateTime @default(now())
+}
+
+model ExamResult {
+  id            Int     @id @default(autoincrement())
+  studentId     Int
+  student       Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  examId        Int
+  exam          Exam    @relation(fields: [examId], references: [id])
+  marksObtained Float?
+  grade         String?
+  passStatus    String? // "PASS", "FAIL", "AWAITING"
+  createdAt     DateTime @default(now())
+
+  @@unique([studentId, examId])
+}
+
+model Notice {
+  id         Int      @id @default(autoincrement())
+  title      String
+  content    String
+  priority   String   @default("NORMAL") // "LOW", "NORMAL", "HIGH", "URGENT"
+  targetRole String   @default("ALL") // "ALL", "STUDENT", "FACULTY", "PARENT"
+  postedBy   Int?
+  isActive   Boolean  @default(true)
+  createdAt  DateTime @default(now())
+}
+
+model LeaveRequest {
+  id         Int      @id @default(autoincrement())
+  studentId  Int
+  student    Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  fromDate   DateTime
+  toDate     DateTime
+  reason     String
+  type       String   @default("CASUAL") // "CASUAL", "MEDICAL", "ON_DUTY"
+  status     String   @default("PENDING") // "PENDING", "APPROVED", "REJECTED"
+  remarks    String?
+  approvedBy Int?
+  createdAt  DateTime @default(now())
+}

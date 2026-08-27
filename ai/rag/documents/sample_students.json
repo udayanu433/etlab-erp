@@ -1,0 +1,114 @@
+{
+  "departments": [
+    {"code": "CSE", "name": "Computer Science and Engineering", "hod": "Dr. John Doe", "established": 2001},
+    {"code": "ECE", "name": "Electronics and Communication Engineering", "hod": "Prof. Sarah Mathew", "established": 2002},
+    {"code": "ME", "name": "Mechanical Engineering", "hod": "Dr. Rajesh Kumar", "established": 2003},
+    {"code": "CE", "name": "Civil Engineering", "hod": "Dr. Suresh Menon", "established": 2001},
+    {"code": "EEE", "name": "Electrical and Electronics Engineering", "hod": "Ms. Lakshmi Devi", "established": 2004}
+  ],
+  "batches": [
+    {"name": "2021-2025", "department": "CSE", "strength": 120},
+    {"name": "2022-2026", "department": "CSE", "strength": 120},
+    {"name": "2023-2027", "department": "CSE", "strength": 120},
+    {"name": "2022-2026", "department": "ECE", "strength": 100},
+    {"name": "2023-2027", "department": "ECE", "strength": 100}
+  ],
+  "courses": [
+    {"code": "CS301", "name": "Data Structures and Algorithms", "semester": 5, "credits": 4, "department": "CSE"},
+    {"code": "CS302", "name": "Operating Systems", "semester": 5, "credits": 4, "department": "CSE"},
+    {"code": "CS303", "name": "Database Management Systems", "semester": 5, "credits": 3, "department": "CSE"},
+    {"code": "CS304", "name": "Computer Networks", "semester": 5, "credits": 3, "department": "CSE"},
+    {"code": "CS305", "name": "Theory of Computation", "semester": 5, "credits": 3, "department": "CSE"},
+    {"code": "MA301", "name": "Probability and Statistics", "semester": 5, "credits": 3, "department": "COMMON"},
+    {"code": "CS391", "name": "Data Structures Lab", "semester": 5, "credits": 2, "department": "CSE"},
+    {"code": "CS392", "name": "OS Lab", "semester": 5, "credits": 2, "department": "CSE"},
+    {"code": "EC201", "name": "Signals and Systems", "semester": 3, "credits": 4, "department": "ECE"},
+    {"code": "EC202", "name": "Electronic Devices and Circuits", "semester": 3, "credits": 4, "department": "ECE"},
+    {"code": "ME201", "name": "Engineering Mechanics", "semester": 3, "credits": 4, "department": "ME"},
+    {"code": "CE201", "name": "Building Materials", "semester": 3, "credits": 3, "department": "CE"}
+  ],
+  "students": [
+    {"roll": "TVE21CS001", "name": "Alex Thomas", "email": "alex.thomas@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9487123456", "bloodGroup": "O+", "gpa": {"sem1": 8.5, "sem2": 8.2, "sem3": 8.8, "sem4": 8.6}},
+    {"roll": "TVE21CS002", "name": "Maria Jose", "email": "maria.jose@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9876543210", "bloodGroup": "A+", "gpa": {"sem1": 9.1, "sem2": 9.0, "sem3": 9.2, "sem4": 9.1}},
+    {"roll": "TVE21CS003", "name": "Rahul Nair", "email": "rahul.nair@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9447123456", "bloodGroup": "B+", "gpa": {"sem1": 7.8, "sem2": 7.5, "sem3": 7.9, "sem4": 8.0}},
+    {"roll": "TVE21CS004", "name": "Sneha Menon", "email": "sneha.menon@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9876123456", "bloodGroup": "AB+", "gpa": {"sem1": 8.9, "sem2": 8.7, "sem3": 9.0, "sem4": 8.8}},
+    {"roll": "TVE21CS005", "name": "Arun Pillai", "email": "arun.pillai@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9487123000", "bloodGroup": "O-", "gpa": {"sem1": 7.2, "sem2": 7.0, "sem3": 7.5, "sem4": 7.3}},
+    {"roll": "TVE21CS006", "name": "Divya Krishna", "email": "divya.krishna@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9876540001", "bloodGroup": "A-", "gpa": {"sem1": 9.5, "sem2": 9.4, "sem3": 9.6, "sem4": 9.5}},
+    {"roll": "TVE21CS007", "name": "Vishnu Prasad", "email": "vishnu.prasad@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9447000456", "bloodGroup": "B+", "gpa": {"sem1": 8.1, "sem2": 7.9, "sem3": 8.3, "sem4": 8.2}},
+    {"roll": "TVE21CS008", "name": "Anjali Sharma", "email": "anjali.sharma@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9876000456", "bloodGroup": "O+", "gpa": {"sem1": 8.7, "sem2": 8.5, "sem3": 8.9, "sem4": 8.8}},
+    {"roll": "TVE21CS009", "name": "Midhun Raj", "email": "midhun.raj@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9487000000", "bloodGroup": "A+", "gpa": {"sem1": 7.6, "sem2": 7.4, "sem3": 7.8, "sem4": 7.7}},
+    {"roll": "TVE21CS010", "name": "Fathima Nazrin", "email": "fathima.nazrin@etlab.edu", "semester": 5, "department": "CSE", "batch": "2021-2025", "phone": "9876000000", "bloodGroup": "B+", "gpa": {"sem1": 9.0, "sem2": 8.8, "sem3": 9.1, "sem4": 9.0}},
+    {"roll": "TVE22CS001", "name": "Gokul Mohan", "email": "gokul.mohan@etlab.edu", "semester": 3, "department": "CSE", "batch": "2022-2026", "phone": "9487111111", "bloodGroup": "AB+", "gpa": {"sem1": 8.3, "sem2": 8.1}},
+    {"roll": "TVE22CS002", "name": "Neha Suresh", "email": "neha.suresh@etlab.edu", "semester": 3, "department": "CSE", "batch": "2022-2026", "phone": "9876111111", "bloodGroup": "O+", "gpa": {"sem1": 8.8, "sem2": 8.6}},
+    {"roll": "TVE22EC001", "name": "Deepak Kumar", "email": "deepak.kumar@etlab.edu", "semester": 3, "department": "ECE", "batch": "2022-2026", "phone": "9447111111", "bloodGroup": "A+", "gpa": {"sem1": 7.9, "sem2": 7.7}},
+    {"roll": "TVE22EC002", "name": "Priya Sharma", "email": "priya.sharma@etlab.edu", "semester": 3, "department": "ECE", "batch": "2022-2026", "phone": "9876111112", "bloodGroup": "B+", "gpa": {"sem1": 9.2, "sem2": 9.0}},
+    {"roll": "TVE22ME001", "name": "Arjun Varma", "email": "arjun.varma@etlab.edu", "semester": 3, "department": "ME", "batch": "2022-2026", "phone": "9487111112", "bloodGroup": "O+", "gpa": {"sem1": 7.5, "sem2": 7.3}}
+  ],
+  "faculty": [
+    {"id": "F001", "name": "Dr. John Doe", "email": "faculty@etlab.edu", "department": "CSE", "designation": "Assistant Professor", "courses": ["CS301", "CS304"]},
+    {"id": "F002", "name": "Prof. Sarah Mathew", "email": "faculty2@etlab.edu", "department": "CSE", "designation": "Associate Professor", "courses": ["CS302", "CS303"]},
+    {"id": "F003", "name": "Dr. Rajesh Kumar", "email": "faculty3@etlab.edu", "department": "ECE", "designation": "Assistant Professor", "courses": ["EC201", "EC202"]},
+    {"id": "F004", "name": "Ms. Lakshmi Devi", "email": "faculty4@etlab.edu", "department": "COMMON", "designation": "Assistant Professor", "courses": ["MA301"]},
+    {"id": "F005", "name": "Dr. Suresh Menon", "email": "faculty5@etlab.edu", "department": "CE", "designation": "Professor", "courses": ["CE201"]}
+  ],
+  "timetable": {
+    "CSE_S5": {
+      "Monday": {"1": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}, "2": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}, "3": {"course": "CS302", "faculty": "Prof. Sarah Mathew", "room": "Room 301"}, "4": {"course": "CS303", "faculty": "Dr. Rajesh Kumar", "room": "Room 302"}, "5": {"course": "MA301", "faculty": "Ms. Lakshmi Devi", "room": "Room 201"}},
+      "Tuesday": {"1": {"course": "CS302", "faculty": "Prof. Sarah Mathew", "room": "Room 301"}, "2": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}, "3": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}, "4": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}, "5": {"course": "MA301", "faculty": "Ms. Lakshmi Devi", "room": "Room 201"}},
+      "Wednesday": {"1": {"course": "CS303", "faculty": "Dr. Rajesh Kumar", "room": "Room 302"}, "2": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}, "3": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}, "4": {"course": "CS302", "faculty": "Prof. Sarah Mathew", "room": "Room 301"}, "5": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}},
+      "Thursday": {"1": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}, "2": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}, "3": {"course": "MA301", "faculty": "Ms. Lakshmi Devi", "room": "Room 201"}, "4": {"course": "CS303", "faculty": "Dr. Rajesh Kumar", "room": "Room 302"}, "5": {"course": "CS301", "faculty": "Dr. John Doe", "room": "CS-Lab-1"}},
+      "Friday": {"1": {"course": "MA301", "faculty": "Ms. Lakshmi Devi", "room": "Room 201"}, "2": {"course": "CS302", "faculty": "Prof. Sarah Mathew", "room": "Room 301"}, "3": {"course": "CS302", "faculty": "Prof. Sarah Mathew", "room": "Room 301"}, "4": {"course": "CS304", "faculty": "Dr. John Doe", "room": "CS-Lab-2"}, "5": {"course": "CS303", "faculty": "Dr. Rajesh Kumar", "room": "Room 302"}}
+    }
+  },
+  "ktu_policies": {
+    "attendance": {
+      "minimum": 75,
+      "lab_minimum": 80,
+      "warning_levels": [
+        {"threshold": 80, "action": "First Warning"},
+        {"threshold": 75, "action": "Parent Notification"},
+        {"threshold": 70, "action": "HOD Meeting"},
+        {"threshold": 60, "action": "Detention"}
+      ],
+      "medical_leave": {
+        "max_percentage": 10,
+        "certificate_required": true,
+        "submission_deadline_days": 3
+      }
+    },
+    "grading": {
+      "system": "10-point GPA",
+      "grades": [
+        {"grade": "O", "points": 10, "min": 90},
+        {"grade": "A+", "points": 9, "min": 80},
+        {"grade": "A", "points": 8.5, "min": 75},
+        {"grade": "B+", "points": 8, "min": 70},
+        {"grade": "B", "points": 7.5, "min": 65},
+        {"grade": "C", "points": 7, "min": 60},
+        {"grade": "D", "points": 6.5, "min": 55},
+        {"grade": "E", "points": 6, "min": 50},
+        {"grade": "F", "points": 0, "min": 0}
+      ],
+      "passing_cgpa": 5.0
+    },
+    "internal_assessment": {
+      "total_marks": 40,
+      "components": [
+        {"name": "Series Test 1", "marks": 15},
+        {"name": "Series Test 2", "marks": 15},
+        {"name": "Assignment", "marks": 5},
+        {"name": "Attendance", "marks": 5}
+      ],
+      "minimum_pass": 15
+    },
+    "revaluation": {
+      "deadline_days": 15,
+      "fee": 500,
+      "result_days": 30
+    },
+    "backlog": {
+      "max_semesters": 4,
+      "max_total_years": 6
+    }
+  }
+}

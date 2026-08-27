@@ -1,0 +1,248 @@
+KTU PLACEMENT AND INTERNSHIP POLICY - APJ Abdul Kalam Technological University
+================================================================================
+
+Regulation: KTU B.Tech Regulation 2019 (as amended)
+Effective: Academic Year 2025-26
+
+1. PLACEMENT OVERVIEW
+-----------------------
+
+1.1 Placement Cell
+(a) Managed by Training and Placement Officer (TPO)
+(b) Coordinated by student placement coordinators
+(c) Supported by faculty advisors
+(d) Industry liaison maintained
+
+1.2 Placement Timeline
+(a) Pre-placement talks: August-November
+(b) Campus recruitment: September-February
+(c) Internship recruitment: December-April
+(d) Summer internships: May-July
+
+1.3 Placement Statistics (2024-25)
+(a) Total students eligible: 450
+(b) Students placed: 380 (84.4%)
+(c) Average salary: ₹4.5 LPA
+(d) Highest salary: ₹45 LPA
+(e) Companies visited: 120+
+
+2. ELIGIBILITY CRITERIA
+-------------------------
+
+2.1 Academic Requirements
+(a) CGPA >= 6.0 (may vary by company)
+(b) No active backlogs (for most companies)
+(c) Minimum attendance: 75%
+(d) No disciplinary issues
+
+2.2 Company-Specific Requirements
+(a) Minimum CGPA: 6.0-8.0 (varies)
+(b) No backlogs: Strict for most companies
+(c) Age limit: 21-25 years (varies)
+(d) Communication skills
+
+2.3 Registration for Placement
+(a) Register through student portal
+(b) Submit resume and details
+(c) Attend mandatory pre-placement training
+(d) Pay placement fee: ₹2,000
+
+3. PLACEMENT PROCESS
+----------------------
+
+3.1 Pre-Placement Talk (PPT)
+(a) Company presentation
+(b) Job description and requirements
+(c) Salary and benefits
+(d) Q&A session
+
+3.2 Online Assessment
+(a) Aptitude test (quantitative, logical, verbal)
+(b) Technical test (coding, domain-specific)
+(c) Duration: 1-3 hours
+(d) Proctored online
+
+3.3 Technical Interview
+(a) Round 1: Technical basics
+(b) Round 2: Advanced technical
+(c) Duration: 30-60 minutes each
+(d) Panel of 2-3 interviewers
+
+3.4 HR Interview
+(a) Behavioral questions
+(b) Salary negotiation
+(c) Bond/service agreement
+(d) Duration: 20-30 minutes
+
+3.5 Offer Letter
+(a) Issued within 2 weeks
+(b) Joining date mentioned
+(c) Salary and benefits detailed
+(d) Acceptance required within 7 days
+
+4. INTERNSHIP OPPORTUNITIES
+-----------------------------
+
+4.1 Types of Internships
+(a) Summer internships (2-3 months)
+(b) Semester-long internships
+(c) Part-time internships
+(d) Remote internships
+
+4.2 Internship Stipend
+(a) Minimum: ₹5,000/month
+(b) Average: ₹15,000/month
+(c) Maximum: ₹1,00,000/month
+(d) Varies by company and role
+
+4.3 Internship Process
+(a) Register through placement cell
+(b) Apply to companies
+(c) Attend interviews
+(d) Accept offer
+
+4.4 Internship Credit
+(a) Maximum 2 courses for internship credit
+(b) Guide assignment required
+(c) Report submission mandatory
+(d) Viva voce for evaluation
+
+5. TRAINING PROGRAMS
+----------------------
+
+5.1 Pre-Placement Training
+(a) Aptitude training (20 hours)
+(b) Technical training (30 hours)
+(c) Soft skills training (20 hours)
+(d) Mock interviews (10 hours)
+
+5.2 Technical Training
+(a) Programming languages (C, C++, Java, Python)
+(b) Data structures and algorithms
+(c) Database management
+(d) Web development
+(e) Cloud computing
+
+5.3 Soft Skills Training
+(a) Communication skills
+(b) Group discussion
+(c) Interview etiquette
+(d) Resume building
+(e) Body language
+
+5.4 Mock Interviews
+(a) Technical mock interviews
+(b) HR mock interviews
+(c) Group discussion practice
+(d) Feedback and improvement
+
+6. TOP RECRUITERS
+-------------------
+
+6.1 IT Companies
+(a) TCS, Infosys, Wipro, HCL
+(b) Cognizant, Accenture, IBM
+(c) Amazon, Google, Microsoft
+(d) Facebook, Apple, Netflix
+
+6.2 Core Companies
+(a) L&T, Tata Steel, BHEL
+(b) NTPC, ONGC, IOCL
+(c) Reliance, Adani, Vedanta
+
+6.3 Finance Companies
+(a) Goldman Sachs, JP Morgan
+(b) Morgan Stanley, Citibank
+(c) HSBC, Standard Chartered
+
+6.4 Startups
+(a) Flipkart, Ola, Swiggy
+(b) Zomato, Paytm, PhonePe
+(c) Razorpay, Cred, Groww
+
+7. PLACEMENT POLICIES
+-----------------------
+
+7.1 One Student One Offer
+(a) Student can accept only one offer
+(b) Cannot appear for other companies after acceptance
+(c) Exception: Higher package companies with TPO approval
+
+7.2 Bond/Service Agreement
+(a) Some companies require bond
+(b) Bond period: 1-3 years
+(c) Bond amount: ₹50,000 - ₹2,00,000
+(d) Read carefully before signing
+
+7.3 Offer Rejection
+(a) Rejection after acceptance: Blacklisted for 1 year
+(b) Medical exception: Allowed with certificate
+(c) Higher studies exception: Allowed with admission proof
+
+7.4 Company Blacklisting
+(a) Companies with poor track record
+(b) Companies with delayed joining
+(c) Companies with salary issues
+(d) TPO decision final
+
+8. CAREER GUIDANCE
+--------------------
+
+8.1 Career Counseling
+(a) Individual career counseling
+(b) Group career workshops
+(c) Alumni mentoring
+(d) Industry expert sessions
+
+8.2 Higher Studies Guidance
+(a) GATE preparation support
+(b) GRE/GMAT guidance
+(c) MS/PhD application support
+(d) Scholarship information
+
+8.3 Entrepreneurship Support
+(a) Startup incubation center
+(b) Seed funding support
+(c) Mentorship programs
+(d) Industry connections
+
+9. DOCUMENTS REQUIRED
+-----------------------
+
+9.1 For Placement Registration
+(a) Updated resume
+(b) Academic transcripts
+(c) ID card copy
+(d) Passport size photos
+
+9.2 For Company Application
+(a) Online application form
+(b) Resume
+(c) Cover letter (if required)
+(d) Portfolio (if applicable)
+
+9.3 For Offer Acceptance
+(a) Offer letter copy
+(b) Acceptance letter
+(c) Bond copy (if applicable)
+(d) Medical fitness certificate
+
+10. CONTACT INFORMATION
+-------------------------
+
+10.1 Training and Placement Officer
+(a) Name: [TPO Name]
+(b) Phone: 0471-XXXXXXX
+(c) Email: tpo@college.edu.in
+
+10.2 Placement Cell
+(a) Phone: 0471-XXXXXXX
+(b) Email: placement@college.edu.in
+(c) Hours: 9:00 AM - 5:00 PM
+
+10.3 Industry Relations
+(a) Phone: 0471-XXXXXXX
+(b) Email: industry@college.edu.in
+
+Source: KTU Placement Guidelines 2025
+Last Updated: 2025-06-01
