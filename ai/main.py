@@ -218,11 +218,21 @@ def process_chat(message: str, session_id: str, user_info: Optional[dict] = None
     pending_params = pending_actions.get(session_id)
 
     # Build initial state
+    has_required_params = False
+    if pending_params:
+        if pending_params.get("tool") == "mark_attendance":
+            has_required_params = (
+                pending_params.get("course_code") is not None and
+                pending_params.get("hour") is not None
+            )
+        else:
+            has_required_params = True
+
     state: AgentState = {
         "messages": messages,
         "intent": None,
         "extracted_params": pending_params,
-        "requires_confirmation": bool(pending_params),
+        "requires_confirmation": has_required_params,
         "confirmed": False,
         "final_response": None,
         "rag_context": None,
@@ -247,9 +257,10 @@ def process_chat(message: str, session_id: str, user_info: Optional[dict] = None
             "user_name": user_name,
         }
 
-    # Persist only actions that actually require confirmation. Read-only tools
-    # execute immediately and must not leave a stale pending action behind.
-    if result.get("requires_confirmation") and result.get("extracted_params"):
+    # Persist the action parameters if we have a mark_attendance action that has not yet executed.
+    # Read-only tools or completed executions should not leave pending parameters behind.
+    tool_name = result.get("extracted_params", {}).get("tool") if isinstance(result.get("extracted_params"), dict) else None
+    if tool_name == "mark_attendance" and result.get("tool_result") is None and result.get("extracted_params"):
         pending_actions[session_id] = result["extracted_params"]
     else:
         pending_actions.pop(session_id, None)

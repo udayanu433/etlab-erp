@@ -157,41 +157,57 @@ router.post('/attendance/mark', authenticateToken, authorize('FACULTY'), async (
       return res.status(403).json({ message: 'You are not assigned to this course' });
     }
 
-    // Check if attendance already exists for this course+date
-    const existing = await prisma.attendance.findFirst({
-      where: {
-        courseId,
-        date: new Date(date),
-      },
-    });
-    if (existing) {
-      return res.status(409).json({ message: 'Attendance already marked for this course on this date. Use update instead.' });
+    // Upsert attendance records — update if exists, create if not
+    let upserted = 0;
+    for (const r of records) {
+      const dateObj = new Date(date);
+      const periodVal = r.period || null;
+      const slotVal = r.slot || (periodVal ? `Period ${periodVal}` : null);
+
+      // Find existing record for this student+course+date+period
+      const existing = await prisma.attendance.findFirst({
+        where: {
+          studentId: r.studentId,
+          courseId,
+          date: dateObj,
+          ...(periodVal ? { period: periodVal } : {}),
+        },
+      });
+
+      if (existing) {
+        await prisma.attendance.update({
+          where: { id: existing.id },
+          data: { status: r.status, slot: slotVal, period: periodVal },
+        });
+      } else {
+        await prisma.attendance.create({
+          data: {
+            studentId: r.studentId,
+            courseId,
+            date: dateObj,
+            status: r.status,
+            slot: slotVal,
+            period: periodVal,
+          },
+        });
+      }
+      upserted++;
     }
 
-    // Bulk create
-    const created = await prisma.attendance.createMany({
-      data: records.map((r) => ({
-        studentId: r.studentId,
-        courseId,
-        date: new Date(date),
-        status: r.status, // 'PRESENT' or 'ABSENT'
-        slot: r.slot || null,
-      })),
-    });
-
-    res.json({ message: `Attendance marked for ${created.count} students`, count: created.count });
+    res.json({ message: `Attendance marked for ${upserted} students`, count: upserted });
   } catch (error) {
     console.error('Mark attendance error:', error);
     res.status(500).json({ message: 'Internal server error' });
   }
 });
 
-// ─── Get attendance for a course on a specific date ───
+// ─── Get attendance for a course on a specific date (optionally filtered by period) ───
 router.get('/attendance/:courseId/:date', authenticateToken, authorize('FACULTY'), async (req, res) => {
   try {
     const facultyId = req.user.faculty?.id;
     const courseId = parseInt(req.params.courseId);
     const date = new Date(req.params.date);
+    const period = req.query.period ? parseInt(req.query.period) : null;
 
     if (!facultyId) return res.status(404).json({ message: 'Faculty profile not found' });
 
@@ -202,8 +218,11 @@ router.get('/attendance/:courseId/:date', authenticateToken, authorize('FACULTY'
       return res.status(403).json({ message: 'You are not assigned to this course' });
     }
 
+    const whereClause = { courseId, date };
+    if (period) whereClause.period = period;
+
     const records = await prisma.attendance.findMany({
-      where: { courseId, date },
+      where: whereClause,
       include: {
         student: { include: { user: { select: { name: true } } } },
       },
@@ -212,12 +231,14 @@ router.get('/attendance/:courseId/:date', authenticateToken, authorize('FACULTY'
     res.json({
       courseId,
       date: date.toISOString().split('T')[0],
+      period: period,
       records: records.map((r) => ({
         studentId: r.studentId,
         studentName: r.student.user.name,
         rollNumber: r.student.rollNumber,
         status: r.status,
         slot: r.slot,
+        period: r.period,
       })),
     });
   } catch (error) {

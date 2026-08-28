@@ -5,12 +5,29 @@ import {
 } from '@mantine/core';
 import { IconClipboardCheck } from '@tabler/icons-react';
 
+// Period definitions with time ranges
+const PERIODS = [
+  { value: 1, label: 'Period 1 (9:00 – 9:50 AM)', start: 9, end: 10 },
+  { value: 2, label: 'Period 2 (10:00 – 10:50 AM)', start: 10, end: 11 },
+  { value: 3, label: 'Period 3 (11:00 – 11:50 AM)', start: 11, end: 12 },
+  { value: 4, label: 'Period 4 (12:00 – 12:50 PM)', start: 12, end: 13 },
+  { value: 5, label: 'Period 5 (2:00 – 2:50 PM)', start: 14, end: 15 },
+  { value: 6, label: 'Period 6 (3:00 – 3:50 PM)', start: 15, end: 16 },
+];
+
+function getCurrentPeriod() {
+  const h = new Date().getHours();
+  const match = PERIODS.find(p => h >= p.start && h < p.end);
+  return match ? match.value : 1;
+}
+
 export default function FacultyAttendance() {
   const [courses, setCourses] = useState([]);
   const [students, setStudents] = useState([]);
   const [selectedCourse, setSelectedCourse] = useState(null);
   const [attendance, setAttendance] = useState({});
   const [date, setDate] = useState(new Date().toISOString().split('T')[0]);
+  const [period, setPeriod] = useState(getCurrentPeriod());
   const [loading, setLoading] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [msg, setMsg] = useState('');
@@ -22,18 +39,35 @@ export default function FacultyAttendance() {
       .catch(() => setLoading(false));
   }, []);
 
-  const loadStudents = async (courseId) => {
+  const loadStudents = async (courseId, dateVal, periodVal) => {
     setSelectedCourse(courseId);
     setMsg('');
-    if (!courseId) { setStudents([]); return; }
+    if (!courseId) { setStudents([]); setAttendance({}); return; }
     const res = await apiFetch(`/api/faculty/course/${courseId}/students`);
     const payload = await res.json();
     const d = (payload.students || []).map(student => ({ ...student, studentId: student.id }));
     setStudents(d);
+    // Default all to PRESENT
     const initial = {};
     d.forEach(s => { initial[s.studentId] = 'PRESENT'; });
+    // Try to load existing attendance for this course + date + period
+    try {
+      const dVal = dateVal || date;
+      const pVal = periodVal || period;
+      const attRes = await apiFetch(`/api/faculty/attendance/${courseId}/${dVal}?period=${pVal}`);
+      const attPayload = await attRes.json();
+      if (attPayload.records && attPayload.records.length > 0) {
+        attPayload.records.forEach(r => { initial[r.studentId] = r.status; });
+        setMsg(`Loaded existing attendance for Period ${pVal} (${attPayload.records.length} records)`);
+      }
+    } catch (_) { /* no existing attendance — use defaults */ }
     setAttendance(initial);
   };
+
+  // Reload attendance when date or period changes (if a course is already selected)
+  useEffect(() => {
+    if (selectedCourse) loadStudents(selectedCourse, date, period);
+  }, [date, period]);
 
   const toggle = (studentId) => {
     setAttendance(prev => ({
@@ -49,6 +83,8 @@ export default function FacultyAttendance() {
       studentId: parseInt(studentId),
       courseId: parseInt(selectedCourse),
       date,
+      slot: `Period ${period}`,
+      period,
       status
     }));
     const res = await apiFetch('/api/faculty/attendance/mark', {
@@ -89,6 +125,15 @@ export default function FacultyAttendance() {
               style={{ border: '1px solid #ced4da', borderRadius: 3, padding: '6px 10px', fontSize: 13 }}
             />
           </div>
+          <Select
+            label="Period / Slot"
+            placeholder="Select period"
+            data={PERIODS.map(p => ({ value: String(p.value), label: p.label }))}
+            value={String(period)}
+            onChange={v => setPeriod(parseInt(v))}
+            radius={0}
+            style={{ width: 240 }}
+          />
         </Group>
       </Paper>
 

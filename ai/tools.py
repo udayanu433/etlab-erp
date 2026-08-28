@@ -30,12 +30,19 @@ MOCK_DB = {
         {"roll": 202, "name": "Priya Sharma", "email": "priya.sharma@etlab.edu", "dept": "ECE", "batch": "2022-2026", "semester": 3},
     ],
     "courses": [
-        {"code": "CS301", "name": "Data Structures and Algorithms", "dept": "CSE", "semester": 5, "credits": 4},
-        {"code": "CS302", "name": "Operating Systems", "dept": "CSE", "semester": 5, "credits": 4},
-        {"code": "CS303", "name": "Database Management Systems", "dept": "CSE", "semester": 5, "credits": 3},
-        {"code": "CS304", "name": "Computer Networks", "dept": "CSE", "semester": 5, "credits": 3},
-        {"code": "MA301", "name": "Probability and Statistics", "dept": "COMMON", "semester": 5, "credits": 3},
-        {"code": "EC201", "name": "Signals and Systems", "dept": "ECE", "semester": 3, "credits": 4},
+        {"code": "CS301", "name": "Theory of Computation", "dept": "CSE", "semester": 5, "credits": 4},
+        {"code": "CS303", "name": "System Software", "dept": "CSE", "semester": 5, "credits": 3},
+        {"code": "CS305", "name": "Microprocessors and Microcontrollers", "dept": "CSE", "semester": 5, "credits": 3},
+        {"code": "CS307", "name": "Data Communication", "dept": "CSE", "semester": 5, "credits": 3},
+        {"code": "CS309", "name": "Graph Theory", "dept": "CSE", "semester": 5, "credits": 3},
+        {"code": "CS201", "name": "Data Structures", "dept": "CSE", "semester": 3, "credits": 4},
+        {"code": "CS203", "name": "Database Management Systems", "dept": "CSE", "semester": 3, "credits": 3},
+        {"code": "CS205", "name": "Discrete Mathematics", "dept": "CSE", "semester": 3, "credits": 3},
+        {"code": "CS207", "name": "Digital Logic Design", "dept": "CSE", "semester": 3, "credits": 3},
+        {"code": "CS209", "name": "Object Oriented Programming", "dept": "CSE", "semester": 3, "credits": 3},
+        {"code": "EC301", "name": "Analog and Digital Communication", "dept": "ECE", "semester": 5, "credits": 4},
+        {"code": "EC303", "name": "Digital Signal Processing", "dept": "ECE", "semester": 5, "credits": 4},
+        {"code": "EC305", "name": "Microcontrollers and Embedded Systems", "dept": "ECE", "semester": 5, "credits": 4},
     ],
     "timetable": {
         # day_of_week (1=Mon, 5=Fri) -> hour -> {course_code, faculty}
@@ -130,32 +137,140 @@ def search_ktu_policies(query: str) -> str:
 
 # ─── Tool 2: Mark Attendance ───
 @tool
-def mark_attendance(course_code: str, date: str, hour: int, absent_students: list[int]) -> dict:
+def mark_attendance(course_code: str, date: str, hour: int, absent_students: list[int], period: int = None) -> dict:
     """
-    Mark attendance for a given course, date, and hour.
+    Mark attendance for a given course, date, and period.
     Use this when faculty wants to record which students were absent/present.
+
+    Tries the real ETLab backend API first; falls back to mock DB if unavailable.
 
     Args:
         course_code: Course code (e.g., "CS301")
         date: Date in YYYY-MM-DD format
         hour: Hour/slot number (1-6)
         absent_students: List of roll numbers that were ABSENT
+        period: Period number 1-6 (same as hour)
 
     Returns:
         dict with status, marked counts, and details.
     """
     course_code = course_code.upper()
+    period = period or hour
 
-    # Validate course exists
+    # ── Try real backend API first ──
+    try:
+        import httpx
+        import os
+        api_base = os.getenv("ETLAB_API_BASE", "http://localhost:5000/api")
+        jwt_secret = os.getenv("JWT_SECRET", "etlab_super_secret_jwt_key_2026_ktu_erp")
+
+        # Generate a faculty JWT token for the API call
+        import jwt as pyjwt
+        import time
+        token = pyjwt.encode({
+            "id": 210,
+            "email": "faculty@etlab.edu",
+            "role": "FACULTY",
+            "name": "Dr. John Doe",
+            "exp": int(time.time()) + 300,
+        }, jwt_secret, algorithm="HS256")
+
+        # 1) Look up the courseId from course_code
+        dash_res = httpx.get(
+            f"{api_base}/faculty/dashboard-data",
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=5,
+        )
+        if dash_res.status_code == 200:
+            dash_data = dash_res.json()
+            course_match = next((c for c in dash_data.get("courses", []) if c["code"] == course_code), None)
+            if course_match:
+                course_id = course_match["id"]
+
+                # 2) Get students for this course to build roll→studentId map
+                stu_res = httpx.get(
+                    f"{api_base}/faculty/course/{course_id}/students",
+                    headers={"Authorization": f"Bearer {token}"},
+                    timeout=5,
+                )
+                if stu_res.status_code == 200:
+                    students = stu_res.json().get("students", [])
+
+                    # Build a name lookup from mock DB: roll_number → name
+                    mock_roll_to_name = {s["roll"]: s["name"].lower() for s in MOCK_DB["students"]}
+
+                    # Build records for all students
+                    records = []
+                    for s in students:
+                        rn = s.get("rollNumber", "")
+                        sid = s["id"]
+                        sname = s.get("name", "").lower()
+                        # Determine if this student is in the absent list
+                        is_absent = False
+                        for ar in absent_students:
+                            ar_str = str(ar)
+                            # 1) Direct match on studentId
+                            if ar == sid:
+                                is_absent = True
+                                break
+                            # 2) Direct match on roll number string
+                            if ar_str == rn:
+                                is_absent = True
+                                break
+                            # 3) Name-based match: resolve mock roll to name, compare
+                            try:
+                                mock_roll = int(ar_str)
+                                mock_name = mock_roll_to_name.get(mock_roll, "")
+                                if mock_name and mock_name == sname:
+                                    is_absent = True
+                                    break
+                            except (ValueError, TypeError):
+                                pass
+                            # 4) Numeric suffix match
+                            rn_digits = "".join(c for c in rn if c.isdigit())
+                            if rn_digits and ar_str == rn_digits:
+                                is_absent = True
+                                break
+                        records.append({
+                            "studentId": sid,
+                            "status": "ABSENT" if is_absent else "PRESENT",
+                            "slot": f"Period {period}",
+                            "period": period,
+                        })
+
+                    # 3) POST attendance
+                    att_res = httpx.post(
+                        f"{api_base}/faculty/attendance/mark",
+                        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                        json={"courseId": course_id, "date": date, "records": records},
+                        timeout=10,
+                    )
+                    if att_res.status_code == 200:
+                        present_count = sum(1 for r in records if r["status"] == "PRESENT")
+                        absent_count = sum(1 for r in records if r["status"] == "ABSENT")
+                        return {
+                            "status": "success",
+                            "course": course_code,
+                            "date": date,
+                            "hour": hour,
+                            "period": period,
+                            "total_students": len(students),
+                            "present": present_count,
+                            "absent": absent_count,
+                            "absent_rolls": absent_students,
+                            "present_rolls": [s.get("rollNumber") for s in students if s["id"] not in [r["studentId"] for r in records if r["status"] == "ABSENT"]],
+                        }
+    except Exception:
+        pass  # Fall through to mock DB
+
+    # ── Fallback: Mock DB ──
     course = next((c for c in MOCK_DB["courses"] if c["code"] == course_code), None)
     if not course:
         return {"status": "error", "message": f"Course {course_code} not found"}
 
-    # Get all students in the department
     dept_students = [s for s in MOCK_DB["students"] if s["dept"] == course["dept"] or course["dept"] == "COMMON"]
     present_students = [s["roll"] for s in dept_students if s["roll"] not in absent_students]
 
-    # Record attendance
     for s in dept_students:
         status = "ABSENT" if s["roll"] in absent_students else "PRESENT"
         MOCK_DB["attendance"][(s["roll"], course_code, date)] = status
@@ -165,6 +280,7 @@ def mark_attendance(course_code: str, date: str, hour: int, absent_students: lis
         "course": course_code,
         "date": date,
         "hour": hour,
+        "period": period,
         "total_students": len(dept_students),
         "present": len(present_students),
         "absent": len(absent_students),

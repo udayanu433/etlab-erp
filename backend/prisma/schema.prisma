@@ -109,6 +109,7 @@ model Attendance {
   date      DateTime
   status    String   // "PRESENT" or "ABSENT"
   slot      String?  // e.g., "Hour 1", "Hour 2"
+  period    Int?     // Period number 1-6
 }
 
 model InternalMark {
