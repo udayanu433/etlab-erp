@@ -1,0 +1,50 @@
+{
+  "step1": {
+    "response": "\u274c I need to know the course code (e.g. CS301) to mark attendance. Please specify the course.",
+    "intent": "erp_action",
+    "sources": null,
+    "requires_confirmation": false,
+    "extracted_params": {
+      "tool": "mark_attendance",
+      "course_code": null,
+      "date": "2026-08-27",
+      "hour": null,
+      "absent_students": [
+        101
+      ],
+      "present_students": [],
+      "faculty_name": null,
+      "day": null,
+      "roll_number": null
+    },
+    "tool_result": null,
+    "session_id": "session_multi_turn_test",
+    "timestamp": "2026-08-27T20:26:17.569762",
+    "user_role": "FACULTY",
+    "user_name": "Dr. John Doe"
+  },
+  "step2": {
+    "response": null,
+    "intent": "erp_action",
+    "sources": null,
+    "requires_confirmation": true,
+    "extracted_params": {
+      "tool": "mark_attendance",
+      "course_code": null,
+      "date": "2026-08-27",
+      "hour": null,
+      "absent_students": [
+        101
+      ],
+      "present_students": [],
+      "faculty_name": null,
+      "day": null,
+      "roll_number": null
+    },
+    "tool_result": null,
+    "session_id": "session_multi_turn_test",
+    "timestamp": "2026-08-27T20:26:17.570797",
+    "user_role": "FACULTY",
+    "user_name": "Dr. John Doe"
+  }
+}

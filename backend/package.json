@@ -23,6 +23,7 @@
     "jsonwebtoken": "^9.0.2",
     "node-cron": "^4.6.0",
     "node-fetch": "^2.7.0",
+    "puppeteer-core": "^25.9.0",
     "ws": "^8.21.3"
   },
   "devDependencies": {

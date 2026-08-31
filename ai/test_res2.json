@@ -1,0 +1,38 @@
+{
+  "step1": {
+    "response": "\u274c I need to know the course code (e.g. CS301) to mark attendance. Please specify the course.",
+    "intent": "erp_action",
+    "sources": null,
+    "requires_confirmation": false,
+    "extracted_params": {
+      "tool": "mark_attendance",
+      "course_code": null,
+      "date": "2026-08-27",
+      "hour": null,
+      "absent_students": [
+        101
+      ],
+      "present_students": [],
+      "faculty_name": null,
+      "day": "Thursday",
+      "roll_number": null
+    },
+    "tool_result": null,
+    "session_id": "session_multi_turn_test",
+    "timestamp": "2026-08-27T20:20:19.566594",
+    "user_role": "FACULTY",
+    "user_name": "Dr. John Doe"
+  },
+  "step2": {
+    "response": "I can mark **Alex\u202fThomas** as absent for today, but I need a few more details before proceeding:\n\n- **Roll number** of Alex\u202fThomas  \n- **Course code** for *Theory of Computation* (e.g.,\u202fCS301) \u2013 the system works with the official course code rather than the title.  \n\nOnce I have those, I\u2019ll confirm with you before actually updating the attendance.",
+    "intent": "general",
+    "sources": null,
+    "requires_confirmation": false,
+    "extracted_params": null,
+    "tool_result": null,
+    "session_id": "session_multi_turn_test",
+    "timestamp": "2026-08-27T20:20:20.941526",
+    "user_role": "FACULTY",
+    "user_name": "Dr. John Doe"
+  }
+}
